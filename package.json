@@ -1,0 +1,13 @@
+{
+  "name": "quietroute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local, region-aware routing advice for Clash Verge Rev on macOS",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test.cjs",
+    "setup": "node manage.cjs install",
+    "remove": "node manage.cjs uninstall"
+  },
+  "dependencies": { "yaml": "2.9.1" }
+}
