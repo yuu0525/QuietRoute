@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+*.yaml
+*.yml
+*.plist
+*.txt
+*.zip
+*.tmp
+*.json
+!package.json
+!package-lock.json
